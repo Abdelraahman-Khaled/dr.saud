@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+/* Site styles, in cascade order. They are written for RTL (Arabic); postcss-rtlcss generates
+   the mirrored rules for LTR (English) at build time. */
+@import "../styles/base.css";
+@import "../styles/enhancements.css";
+@import "../styles/article-visuals.css";
+@import "../styles/content-sections.css";
+@import "../styles/pages.css";
+@import "../styles/responsive.css";
+@import "../styles/ui.css";

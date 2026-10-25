@@ -1,9 +1,39 @@
-import{NextResponse}from'next/server';
-const locales=['ar','en'];
-const publicFiles=new Set(JSON.parse(process.env.PUBLIC_FILES||'[]'));
-// Pick ar/en from the saved choice, then the browser's Accept-Language (by q-value), defaulting to Arabic.
-function preferred(req){const saved=req.cookies.get('NEXT_LOCALE')?.value;if(locales.includes(saved))return saved;const langs=(req.headers.get('accept-language')||'').split(',').map(part=>{const[tag,q]=part.trim().split(';q=');return{lang:tag.toLowerCase().split('-')[0],q:q?parseFloat(q):1}}).filter(x=>locales.includes(x.lang)).sort((a,b)=>b.q-a.q);return langs[0]?.lang||'ar'}
-export function proxy(req){const{pathname}=req.nextUrl;if(locales.some(l=>pathname===('/'+l)||pathname.startsWith('/'+l+'/')))return;if(pathname.startsWith('/_next/')||publicFiles.has(pathname))return;const url=req.nextUrl.clone();
-// Unknown files (e.g. /favicon.ico) get the localized 404 instead of being treated as a language segment.
-if(/\.[^/]+$/.test(pathname)){url.pathname='/ar'+pathname;return NextResponse.rewrite(url)}
-url.pathname='/'+preferred(req)+pathname;return NextResponse.redirect(url,307)}
+import { NextResponse } from 'next/server';
+import { defaultLocale, hasLocale, locales } from '@/lib/i18n';
+
+// Files in /public (plus the generated sitemap and robots.txt), listed at build time by next.config.mjs.
+const publicFiles = new Set(JSON.parse(process.env.PUBLIC_FILES || '[]'));
+
+// The saved language choice first, then the browser's Accept-Language (by q-value).
+function preferredLocale(request) {
+  const saved = request.cookies.get('NEXT_LOCALE')?.value;
+  if (hasLocale(saved)) return saved;
+
+  const accepted = (request.headers.get('accept-language') || '')
+    .split(',')
+    .map((part) => {
+      const [tag, quality] = part.trim().split(';q=');
+      return { locale: tag.toLowerCase().split('-')[0], quality: quality ? parseFloat(quality) : 1 };
+    })
+    .filter(({ locale }) => hasLocale(locale))
+    .sort((a, b) => b.quality - a.quality);
+
+  return accepted[0]?.locale || defaultLocale;
+}
+
+export function proxy(request) {
+  const { pathname } = request.nextUrl;
+  const hasLocalePrefix = locales.some((locale) => pathname === `/${locale}` || pathname.startsWith(`/${locale}/`));
+  if (hasLocalePrefix || pathname.startsWith('/_next/') || publicFiles.has(pathname)) return;
+
+  const url = request.nextUrl.clone();
+
+  // Unknown files (e.g. /favicon.ico) get the localized 404 page instead of a redirect.
+  if (/\.[^/]+$/.test(pathname)) {
+    url.pathname = `/${defaultLocale}${pathname}`;
+    return NextResponse.rewrite(url);
+  }
+
+  url.pathname = `/${preferredLocale(request)}${pathname}`;
+  return NextResponse.redirect(url, 307);
+}

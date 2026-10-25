@@ -1,0 +1,448 @@
+{
+  "meta": {
+    "home": {
+      "title": "Dr. Saud | Hernia Treatment & Abdominal Wall Reconstruction in Riyadh",
+      "description": "Meet Dr. Saud and learn about general surgery and abdominal wall reconstruction procedures in Riyadh."
+    },
+    "about": {
+      "title": "About Dr. Saud Al-Zahrani",
+      "description": "Learn about Dr. Saud’s experience, areas of care and place of practice in Riyadh."
+    },
+    "procedures": {
+      "title": "Procedures",
+      "description": "Browse the five procedures, with their assessment, preparation, risks and recovery."
+    },
+    "articles": {
+      "title": "Educational Articles",
+      "description": "Articles about hernias, the abdominal wall, preparation and recovery."
+    },
+    "faq": {
+      "title": "Frequently Asked Questions",
+      "description": "Answers about the consultation, appointments and preparing for your visit."
+    },
+    "contact": {
+      "title": "Contact & Appointments",
+      "description": "Contact us on WhatsApp to ask about an appointment at Al Hammadi Hospital – Al Nuzha."
+    },
+    "privacy": {
+      "title": "Privacy & Contact",
+      "description": "Information about browsing, external links and contact channels."
+    },
+    "procedureTitle": "{title} | Dr. Saud",
+    "notFoundTitle": "Page not found | Dr. Saud"
+  },
+  "common": {
+    "doctorName": "Dr. Saud Al-Zahrani",
+    "doctorTitle": "Consultant in General & Laparoscopic Surgery and Abdominal Wall Reconstruction",
+    "logoAlt": "Dr. Saud Al-Zahrani — Consultant in General & Laparoscopic Surgery and Abdominal Wall Reconstruction",
+    "hospital": "Al Hammadi Hospital – Al Nuzha",
+    "hospitalLocation": "Al Hammadi Hospital – Al Nuzha, Riyadh",
+    "cityCountry": "Riyadh, Saudi Arabia",
+    "placeOfPractice": "Place of practice",
+    "illustrativeImage": "Illustrative image"
+  },
+  "whatsapp": {
+    "label": "Contact on WhatsApp",
+    "topic": "a consultation",
+    "message": "Hello, I would like to ask about {topic} with Dr. Saud.",
+    "contactLabel": "Ask about assessing your case",
+    "contactTopic": "a suitable appointment",
+    "contactMessage": "Hello, I would like to ask about {topic} with Dr. Saud."
+  },
+  "header": {
+    "skipToContent": "Skip to content",
+    "tagline": "Care that starts with understanding you",
+    "homeLabel": "Dr. Saud — Home",
+    "menu": "Main menu",
+    "navigation": "Main navigation",
+    "showProcedures": "Show procedures list",
+    "switchLanguage": "العربية",
+    "askAppointment": "Ask about an appointment",
+    "book": "Book your consultation"
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "procedures": "Procedures",
+    "articles": "Articles",
+    "faq": "FAQs",
+    "contact": "Contact"
+  },
+  "footer": {
+    "about": "About",
+    "procedures": "Procedures",
+    "faq": "FAQs",
+    "privacy": "Privacy",
+    "copyright": "© {year} Dr. Saud Al-Zahrani. All rights reserved.",
+    "disclaimer": "Educational content is not a substitute for medical assessment."
+  },
+  "home": {
+    "hero": {
+      "note": "Specialised care. A clear vision.",
+      "title": "Hernia treatment and <br/><em>abdominal wall</em> reconstruction in Riyadh",
+      "lead": "A clear understanding of your case, and an assessment that helps<br desktop/> decide the right plan.",
+      "meet": "Meet Dr. Saud",
+      "scrollCue": "Discover the care journey",
+      "experience": "10 years of experience",
+      "badge": "Specialised care<br/><b>and a clear step forward</b>",
+      "years": "years of experience<br/>in general surgery"
+    },
+    "trust": ["General Surgery", "Abdominal Wall Reconstruction", "Complex Hernia Treatment", "Riyadh, Saudi Arabia"],
+    "about": {
+      "label": "Every case has its details.<br/><b>And every plan starts with listening.</b>",
+      "kicker": "About Dr. Saud",
+      "title": "Experience that listens to you,<br/>and a plan that fits your case.",
+      "paragraphs": [
+        "Dr. Saud Al-Zahrani works in general surgery and abdominal wall reconstruction, with experience spanning 10 years, and practises at Al Hammadi Hospital – Al Nuzha in Riyadh.",
+        "The assessment focuses on understanding your symptoms and surgical history and explaining the options clearly, so you know the next step and what it means for your case."
+      ],
+      "points": [
+        "An individual assessment for every case",
+        "A simple explanation of the options",
+        "Attention to your questions and expectations"
+      ],
+      "more": "More about Dr. Saud"
+    },
+    "anatomy": {
+      "kicker": "A clearer understanding of your case",
+      "title": "Abdominal wall reconstruction,<br/><em>focused on strength and function.</em>",
+      "intro": "The abdominal wall is made of layers that work together for support and movement. Reconstruction aims to restore the wall in suitable cases, based on an individual assessment and a plan the doctor explains.",
+      "link": "Learn about abdominal wall reconstruction",
+      "controlsLabel": "Explore the layers of the abdominal wall",
+      "instruction": "Choose a layer to learn about it",
+      "figureLabel": "Simplified drawing of the abdominal wall layers, from the skin to the deep layers",
+      "caption": "Simplified illustration; it does not indicate a surgical technique",
+      "layers": [
+        { "name": "Skin", "text": "The outer layer that covers the abdominal wall." },
+        { "name": "Fatty layer", "text": "Tissue beneath the skin whose thickness varies from person to person." },
+        {
+          "name": "Muscles and supporting tissue",
+          "text": "The muscles and fascia help support the abdominal wall. The doctor discusses the nature of any weakness and the options for managing it after the examination."
+        },
+        {
+          "name": "Deep layers",
+          "text": "The wall includes deeper layers. This drawing is simplified and does not show every anatomical detail."
+        }
+      ],
+      "csection": {
+        "title": "After a caesarean section?",
+        "text": "Not every bulge around the scar is a hernia, but an assessment clarifies the picture and determines whether any intervention is needed.",
+        "link": "Read about hernia after a caesarean"
+      }
+    },
+    "services": {
+      "kicker": "Procedures",
+      "title": "Specialised care,<br/>starting with the right assessment.",
+      "intro": "Explore the areas of care, and discover how<br/>your journey towards a better understanding of your case can begin.",
+      "featuredTag": "Subspecialty",
+      "descriptions": [
+        "Restoring the muscles and tissues of the abdominal wall to recover its strength and function, in cases of large or recurrent hernias and wall weakness after previous operations, based on the doctor’s assessment.",
+        "Diagnosis and treatment of all types of hernia, including inguinal, umbilical and incisional hernias, as well as complex and recurrent hernias.",
+        "Removing the gallbladder through small laparoscopic incisions, after assessing the case and confirming the need for the procedure.",
+        "Removing the appendix when needed, with an assessment of the case and a decision on the suitable care pathway and intervention.",
+        "Assessing cysts to identify their type and location, and discussing removal when it is suitable and within the doctor’s scope of practice."
+      ],
+      "link": "Learn about the procedure"
+    },
+    "journey": {
+      "kicker": "Your journey with us",
+      "title": "From the first question,<br/>to a <em>clear</em> step.",
+      "intro": "How does the assessment of your case begin?<br/>Scroll to follow the journey, step by step.",
+      "imageAlt": "Illustrative image of a stethoscope and a notebook for preparing for the consultation",
+      "imageLabel": "You are a partner in understanding the plan.",
+      "steps": [
+        {
+          "title": "We listen first",
+          "body": "Room to explain what you feel, when it started, and which questions you would like answered.",
+          "detail": "Symptoms · Medical history · Your expectations"
+        },
+        {
+          "title": "We understand the full picture",
+          "body": "A medical examination, a review of reports and previous operations, and deciding which tests may be needed for your case.",
+          "detail": "Examination · Reports · Individual assessment"
+        },
+        {
+          "title": "We explain and discuss",
+          "body": "A simple explanation of the available options and what they mean for your case, with a discussion of expectations and questions.",
+          "detail": "Options · Your questions · Shared understanding"
+        },
+        {
+          "title": "A clear next step",
+          "body": "Deciding the suitable step after the assessment, and what you need to know about preparation or follow-up.",
+          "detail": "Plan · Preparation · Follow-up"
+        }
+      ],
+      "cta": "Start by asking about an assessment",
+      "ctaMessage": "I would like to ask about an assessment"
+    },
+    "prepare": {
+      "kicker": "Get more from your visit",
+      "title": "A clearer consultation,<br/>with simple preparation.",
+      "intro": "Gather what you have, and write down what concerns you.<br/>Every detail helps in understanding your case.",
+      "link": "Questions before your visit",
+      "items": [
+        {
+          "title": "Your previous reports",
+          "text": "Available reports and test results, and information about previous operations."
+        },
+        {
+          "title": "Your medication list",
+          "text": "The names of the medicines you take, to discuss during the consultation."
+        },
+        {
+          "title": "The questions on your mind",
+          "text": "What would you like to understand? What do you expect from the assessment?"
+        },
+        { "title": "Details of your symptoms", "text": "When did the symptoms start? How do they affect your day?" }
+      ]
+    },
+    "faq": {
+      "kicker": "FAQs",
+      "title": "Answers to help you<br/>take the first step.",
+      "intro": "Didn’t find an answer to your question?<br/>You can ask directly on WhatsApp.",
+      "cta": "Ask us on WhatsApp",
+      "items": [
+        [
+          "How do I request an appointment with Dr. Saud?",
+          "You can contact us on WhatsApp to ask about a suitable appointment. The appointment is confirmed by reception, and sending a message does not mean a confirmed booking."
+        ],
+        [
+          "What should I bring to the first consultation?",
+          "Bring any previous reports and test results you have, a list of your medicines, and information about any previous operations, to discuss with the doctor during the visit."
+        ],
+        [
+          "Can my case be assessed over WhatsApp?",
+          "WhatsApp is for enquiries and arranging appointments. The diagnosis and the suitable plan depend on a medical assessment."
+        ],
+        [
+          "Can I ask about my condition after a caesarean section?",
+          "Yes, you can ask about an assessment of the abdominal wall or a hernia after a caesarean. Not every change in the shape of the abdomen is a hernia, and the doctor determines the nature of the condition after the examination."
+        ],
+        [
+          "Where does the consultation take place?",
+          "Dr. Saud practises at Al Hammadi Hospital – Al Nuzha branch, Riyadh. Contact reception to confirm the appointment and details before your visit."
+        ]
+      ]
+    },
+    "contact": {
+      "kicker": "Your first step starts here",
+      "title": "Understanding your case starts<br/>with a clear conversation.",
+      "text": "Ask about an assessment and a suitable appointment with Dr. Saud.",
+      "topic": "a suitable appointment",
+      "cta": "Ask about a suitable appointment",
+      "note": "Appointment requests are confirmed by reception.",
+      "hospital": "Al Hammadi Hospital",
+      "branch": "Al Nuzha branch · Riyadh",
+      "enquiries": "Contact & enquiries"
+    }
+  },
+  "articlesSection": {
+    "kicker": "Educational content",
+    "title": "Read before your visit",
+    "intro": "Short articles that answer specific questions and connect you with the details of the relevant procedure.",
+    "all": "All articles",
+    "meta": "Patient guide · Short read",
+    "read": "Read the article"
+  },
+  "articleVisuals": {
+    "coverNote": "Generated illustrative image; does not depict a real patient",
+    "guideKicker": "Your visual guide",
+    "items": [
+      {
+        "alt": "Generated illustrative scene of a medical consultation discussing symptoms",
+        "caption": "Understanding symptoms starts with a clear conversation and a medical examination.",
+        "label": "From noticing to assessment",
+        "intro": "Three points to help you organise what you want to discuss.",
+        "steps": [
+          ["Notice the change", "When did the bulge appear? Does it change when standing or coughing?"],
+          ["Write down the details", "Mention any associated pain and any previous operations."],
+          ["Discuss the assessment", "The examination helps clarify the cause and the suitable options."]
+        ],
+        "note": "Sudden severe pain, vomiting or a change in the colour of the bulge needs urgent assessment."
+      },
+      {
+        "alt": "Generated illustrative scene of a woman discussing her questions with a female doctor",
+        "caption": "A space for your questions about changes after a caesarean section.",
+        "label": "Before the consultation, prepare the full picture",
+        "intro": "Simple information that makes the conversation about your case clearer.",
+        "steps": [
+          ["Surgical history", "When was the caesarean? Have you had other operations?"],
+          ["Available reports", "Bring any previous reports and test results you have."],
+          ["Your questions first", "Note what has changed and what is bothering you."]
+        ],
+        "note": "Not every bulge around the scar is a hernia; identifying the cause needs a medical assessment."
+      },
+      {
+        "alt": "Generated illustrative scene of a man moving calmly at home",
+        "caption": "Returning to your routine is gradual and follows the medical team’s instructions.",
+        "label": "A map of your recovery questions",
+        "intro": "Discuss these points before discharge, and write down your own instructions.",
+        "steps": [
+          ["Daily care", "How do I care for the wounds and follow the prescribed medicines?"],
+          ["Returning to activity", "When can I return to moving, work, driving and lifting?"],
+          ["Follow-up", "When is my review appointment? Who do I contact if a problem appears?"]
+        ],
+        "note": "Recovery differs from person to person; these points are not a timeline or a treatment plan."
+      }
+    ]
+  },
+  "breadcrumbs": {
+    "home": "Home"
+  },
+  "endCta": {
+    "kicker": "The next step",
+    "title": "Discuss the details that apply to you.",
+    "text": "General information helps you prepare, and a medical assessment determines what suits your case."
+  },
+  "procedure": {
+    "patientGuide": "Patient guide",
+    "onThisPage": "On this page",
+    "faq": "FAQs",
+    "sources": "Sources for further reading",
+    "prepareQuestions": "Prepare your questions before the consultation.",
+    "contactLink": "Contact & appointments →",
+    "urgentTitle": "When should you go to the emergency department?",
+    "readingNote": "General educational content · Not a substitute for examination and individual assessment",
+    "inlineTitle": "Is this similar to what you would like to discuss?",
+    "inlineText": "You can ask about a suitable appointment and raise your questions during the assessment.",
+    "faqKicker": "Answers specific to this procedure",
+    "faqTitle": "Frequently asked questions about {title}",
+    "sourcesNote": "General references for medical information. They do not represent an endorsement of the doctor’s qualifications or a promise of a specific technique or result.",
+    "readAlso": "Read also",
+    "related": "Related procedures"
+  },
+  "proceduresIndex": {
+    "eyebrow": "Areas of care",
+    "description": "Choose a procedure to read about its assessment, preparation, risks, recovery and related questions, each on its own page.",
+    "explore": "Explore the details"
+  },
+  "about": {
+    "title": "About the doctor",
+    "text": "Experience spanning 10 years, practising at Al Hammadi Hospital – Al Nuzha in Riyadh. This website introduces the areas of care and helps you prepare for an assessment that discusses the details of your case and your questions.",
+    "facts": [
+      ["10 years", "of experience"],
+      ["Riyadh", "Place of practice"],
+      ["Abdominal wall", "Main area of focus"]
+    ],
+    "understandingTitle": "Understanding the case before discussing the procedure",
+    "understandingText": "The consultation begins by listening to your symptoms, medical history and previous operations. The examination and a review of reports help form a clearer picture, and then the options and what each involves are discussed. The aim is for you to know why a particular step is proposed, and which questions need answers.",
+    "areasTitle": "Areas of care",
+    "prepareTitle": "Prepare for a more useful visit",
+    "prepareText": "Bring the reports you have, and write down your medicines, previous operations and the questions on your mind. Having this information to hand leaves more time to explain the options and discuss your expectations.",
+    "faqLink": "Questions before the consultation",
+    "ctaTopic": "a consultation"
+  },
+  "contact": {
+    "eyebrow": "Appointments & enquiries",
+    "title": "Let’s plan your next step.",
+    "description": "Contact us on WhatsApp to ask about an assessment and arrange an appointment, then confirm the details with reception.",
+    "map": "Find the hospital on the map ↗",
+    "mapNote": "Make sure you choose the Al Nuzha branch and confirm the attendance details before your visit.",
+    "whatsappTitle": "Contact on WhatsApp",
+    "whatsappText": "Ask about available appointments, the type of enquiry and what to bring. Sending a message does not confirm a booking.",
+    "whatsappCta": "Ask about a suitable appointment",
+    "whatsappNote": "Clinic times and insurance details are confirmed by reception.",
+    "checklistTitle": "What should I mention in the first message?",
+    "checklist": [
+      "That you would like to arrange a consultation with Dr. Saud.",
+      "The general type of enquiry: hernia, abdominal wall, gallbladder, appendix or cysts.",
+      "A convenient time to contact you, without sending sensitive medical reports or photos in the first message."
+    ],
+    "urgentTitle": "Urgent cases",
+    "urgentText": "WhatsApp is not an emergency channel. If you have severe symptoms or rapid deterioration, go to the nearest emergency department."
+  },
+  "article": {
+    "generalContent": "General educational content",
+    "shortRead": "Short read",
+    "inThisArticle": "In this article",
+    "relatedArrow": "→",
+    "relatedProcedure": "Related procedure",
+    "questionsTitle": "Questions to write down before the consultation",
+    "questions": [
+      "What explains the symptoms in my case, and do I need further tests?",
+      "What are the suitable options, and what are the benefits and risks of each?",
+      "Which signs need urgent review?"
+    ],
+    "sourceTitle": "Medical source",
+    "sourceNote": "This information is general and does not mean that a particular diagnosis or procedure is right for you without an assessment.",
+    "relatedDetails": "Details of the related procedure",
+    "moreArticles": "Other articles you may find useful"
+  },
+  "faq": {
+    "eyebrow": "Before the consultation",
+    "title": "Common questions, clear answers.",
+    "description": "Information about attending, appointments and assessment, with more specific questions on each procedure’s page.",
+    "ctaTopic": "a consultation",
+    "items": [
+      [
+        "How do I request an appointment?",
+        "Contact us on WhatsApp to ask about an assessment and a suitable appointment. The message is a request to be contacted; the appointment is confirmed by reception."
+      ],
+      [
+        "Where does the consultation take place?",
+        "Dr. Saud practises at Al Hammadi Hospital – Al Nuzha branch, Riyadh. Confirm the appointment details and where to attend with reception before your visit."
+      ],
+      [
+        "What should I bring to the first visit?",
+        "Available reports and test results, reports of previous operations, and a list of your medicines, supplements and allergies. Also write down your symptoms and the questions you want to discuss."
+      ],
+      [
+        "Do I need new scans before attending?",
+        "Don’t have tests done just because you read this website. Bring what you have, and the doctor will decide what may be needed after the assessment."
+      ],
+      [
+        "Can a diagnosis be made from a photo or a message?",
+        "Information you send may help arrange contact, but it does not replace an examination and does not confirm a diagnosis or treatment plan."
+      ],
+      [
+        "Are prices and insurance coverage published?",
+        "Approved prices or coverage details are not available on the website. Ask reception or the hospital about the cost and insurance requirements before your appointment."
+      ],
+      [
+        "How do I know how long recovery will take?",
+        "It varies with the case, the procedure and the nature of your work. Ask the doctor for separate instructions on activity, driving, work and lifting."
+      ],
+      [
+        "Is every bulge after a caesarean a hernia?",
+        "No. Changes around the scar or in the shape of the abdomen have different causes, and an examination determines their nature."
+      ],
+      [
+        "What should I do if my condition is urgent?",
+        "Go to the emergency department if symptoms are severe or getting worse, and don’t wait for a WhatsApp reply or a clinic appointment."
+      ]
+    ]
+  },
+  "privacy": {
+    "eyebrow": "Website information",
+    "title": "Privacy & contact",
+    "description": "How this version of the website handles browsing and moving to contact channels.",
+    "sections": [
+      [
+        "Browsing the website",
+        "This version has no user accounts, no form for uploading medical reports and no online booking system. We do not ask you to enter health data on the website’s pages."
+      ],
+      [
+        "External contact",
+        "The WhatsApp buttons take you to an external service governed by its own policies. The link may include a ready-made general enquiry related to the page, and sending the message remains your decision within WhatsApp. Avoid including sensitive information in your first enquiry."
+      ],
+      [
+        "Technical services and links",
+        "The website is hosted on Sites and loads its font from Google Fonts. These services may process technical connection data according to their policies. Map and medical source links open external websites; review each service’s policy when using it."
+      ],
+      [
+        "Content and images",
+        "The medical content is for education and is not a diagnosis. Images labelled “temporary illustrative” are generated and do not show the doctor or the actual hospital facilities."
+      ],
+      [
+        "Enquiries",
+        "For enquiries about contact or appointments, use the contact page. Do not use the website or WhatsApp to delay seeking urgent care."
+      ]
+    ],
+    "contactLink": "Contact page"
+  },
+  "notFound": {
+    "title": "This page does not exist.",
+    "text": "You can return to the home page or explore the procedures.",
+    "back": "Back to home"
+  }
+}

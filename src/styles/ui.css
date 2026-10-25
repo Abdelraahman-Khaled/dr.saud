@@ -1,0 +1,27 @@
+/* Language switcher in the main navigation. */
+.lang-switch{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:30px;padding:6px 12px;font-size:13px;font-weight:600;color:var(--navy);white-space:nowrap}
+.lang-switch:hover{background:#edf6fa}
+.lang-switch[lang=ar]{font-family:var(--font-tajawal),sans-serif}
+@media(max-width:800px){nav>a.lang-switch{border-radius:8px;padding:12px;font-size:16px}}
+/* Directional icons are drawn for RTL; point them the other way in English. The individual `scale`
+   property composes with any existing `transform` (e.g. hover nudges). */
+html[dir="ltr"] .lucide-arrow-left,html[dir="ltr"] .lucide-arrow-up-left,html[dir="ltr"] .lucide-chevron-left{scale:-1 1}
+/* Procedures dropdown: keep it above page content and show its open state on the chevron. */
+.dropdown-menu{z-index:40}
+.dropdown-heading>button svg{transition:transform .2s}
+.dropdown.open .dropdown-heading>button svg{transform:rotate(180deg)}
+.dropdown.open .dropdown-heading>a{color:#1686b0}
+/* Full logo artwork in the header and footer (Arabic pages). */
+.logo img.logo-full{width:auto;height:68px;max-width:100%}
+footer .logo img.logo-full{height:72px}
+@media(max-width:800px){.logo img.logo-full{height:50px}footer .logo img.logo-full{height:60px}}
+@media(max-width:380px){.logo img.logo-full{height:44px}}
+/* Floating WhatsApp button. */
+.floating .wa-float{position:relative;display:grid;place-items:center;width:58px;height:58px;border-radius:50%;background:#25d366;color:#fff;box-shadow:0 8px 24px #25d36655,0 2px 6px #0000001f;transition:transform .2s,box-shadow .2s}
+.floating .wa-float svg{display:block;width:30px;height:30px;color:#fff}
+.floating .wa-float:before{content:'';position:absolute;inset:0;border-radius:50%;background:#25d366;z-index:-1;animation:wa-pulse 2.4s ease-out infinite}
+.floating .wa-float:hover{transform:scale(1.07);box-shadow:0 10px 28px #25d36677,0 2px 6px #0000001f}
+.floating .wa-float:focus-visible{outline:3px solid #104e64;outline-offset:3px}
+@keyframes wa-pulse{0%{transform:scale(1);opacity:.55}70%,100%{transform:scale(1.6);opacity:0}}
+@media(prefers-reduced-motion:reduce){.floating .wa-float:before{animation:none}}
+@media(max-width:800px){.floating .wa-float{width:54px;height:54px}.floating .wa-float svg{width:28px;height:28px}}

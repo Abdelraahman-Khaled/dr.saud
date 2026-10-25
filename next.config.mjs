@@ -1,6 +1,23 @@
-import{readdirSync}from'node:fs';
-// The proxy needs to tell real public assets apart from unknown paths (see src/proxy.js).
-const publicFiles=readdirSync(new URL('./public',import.meta.url)).map(f=>'/'+f);
+import { readdirSync } from 'node:fs';
+
+// The proxy needs to tell real public files apart from unknown paths (see src/proxy.js).
+const publicFiles = readdirSync(new URL('./public', import.meta.url)).map((file) => `/${file}`);
+
 /** @type {import('next').NextConfig} */
-const nextConfig={trailingSlash:true,reactStrictMode:true,experimental:{globalNotFound:true},env:{PUBLIC_FILES:JSON.stringify([...publicFiles,'/sitemap.xml','/robots.txt'])}};
+const nextConfig = {
+  trailingSlash: true,
+  reactStrictMode: true,
+  // Lets the dev server be opened at http://127.0.0.1:3000 as well as http://localhost:3000.
+  allowedDevOrigins: ['127.0.0.1'],
+  images: {
+    qualities: [75, 90],
+  },
+  experimental: {
+    globalNotFound: true,
+  },
+  env: {
+    PUBLIC_FILES: JSON.stringify([...publicFiles, '/sitemap.xml', '/robots.txt']),
+  },
+};
+
 export default nextConfig;
