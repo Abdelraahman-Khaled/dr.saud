@@ -3,7 +3,8 @@ import RichText from '@/components/ui/RichText';
 import WhatsAppButton from '@/components/ui/WhatsAppButton';
 import FaqAccordion from './FaqAccordion';
 
-export default function FaqSection({ dict }) {
+// `items` are the published questions marked "show on home" in the dashboard.
+export default function FaqSection({ dict, items }) {
   const faq = dict.home.faq;
 
   return (
@@ -20,7 +21,7 @@ export default function FaqSection({ dict }) {
           {faq.cta}
         </WhatsAppButton>
       </Reveal>
-      <FaqAccordion items={faq.items} />
+      <FaqAccordion items={items} />
     </section>
   );
 }

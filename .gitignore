@@ -4,3 +4,9 @@ out/
 next-env.d.ts
 .sites-runtime/
 outputs/
+
+# Dashboard data (database + uploaded images) and local backups
+/storage
+/backups
+.env
+.env*.local

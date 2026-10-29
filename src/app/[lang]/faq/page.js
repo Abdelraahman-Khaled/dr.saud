@@ -4,6 +4,7 @@ import PageHeading from '@/components/ui/PageHeading';
 import QuestionList from '@/components/ui/QuestionList';
 import { getDictionary, getLocale } from '@/lib/dictionaries';
 import { pageMetadata } from '@/lib/metadata';
+import { getFaqs } from '@/server/articles';
 
 export async function generateMetadata() {
   const lang = await getLocale();
@@ -20,7 +21,7 @@ export default async function FaqPage() {
       <Breadcrumbs lang={lang} dict={dict} title={dict.nav.faq} />
       <PageHeading eyebrow={dict.faq.eyebrow} title={dict.faq.title} description={dict.faq.description} />
       <section className="container faq-page">
-        <QuestionList items={dict.faq.items} />
+        <QuestionList items={getFaqs(lang)} />
         <EndCta dict={dict} topic={dict.faq.ctaTopic} />
       </section>
     </>

@@ -7,12 +7,13 @@ import Breadcrumbs from '@/components/ui/Breadcrumbs';
 import ContactButton from '@/components/ui/ContactButton';
 import EndCta from '@/components/ui/EndCta';
 import QuestionList from '@/components/ui/QuestionList';
-import { getArticles, getProcedure, getProcedures, procedureSlugs } from '@/content';
+import { getProcedure, getProcedures, legacyArticleSlugs, procedureSlugs } from '@/content';
 import { getDictionary, getLocale } from '@/lib/dictionaries';
 import { format, padNumber } from '@/lib/format';
 import { getOtherLocale } from '@/lib/i18n';
 import { pageMetadata } from '@/lib/metadata';
 import { routes } from '@/lib/routes';
+import { getArticle, getArticles } from '@/server/articles';
 
 // Procedure pages live directly under the locale, e.g. /ar/hernia-repair/.
 // Unknown slugs fall through to notFound() so the localized 404 page is shown.
@@ -43,7 +44,10 @@ export default async function ProcedurePage({ params }) {
   const dict = await getDictionary();
   const text = dict.procedure;
   const procedures = getProcedures(lang);
-  const relatedArticle = getArticles(lang)[procedure.article];
+  // The article this procedure always pointed to, else the newest article linked to it in the dashboard.
+  const relatedArticle =
+    getArticle(lang, legacyArticleSlugs[procedure.article]) ||
+    getArticles(lang).find((article) => article.procedureSlug === procedure.slug);
   const altLang = getOtherLocale(lang);
 
   return (
@@ -144,13 +148,15 @@ export default async function ProcedurePage({ params }) {
               </a>
             ))}
           </section>
-          <div className="related-reading">
-            <span className="kicker">{text.readAlso}</span>
-            <Link href={routes.article(lang, relatedArticle.slug)}>
-              {relatedArticle.title}
-              <ArrowLeft size={20} />
-            </Link>
-          </div>
+          {relatedArticle && (
+            <div className="related-reading">
+              <span className="kicker">{text.readAlso}</span>
+              <Link href={routes.article(lang, relatedArticle.slug)}>
+                {relatedArticle.title}
+                <ArrowLeft size={20} />
+              </Link>
+            </div>
+          )}
         </article>
       </div>
       <section className="container related-services">

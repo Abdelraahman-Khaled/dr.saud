@@ -4,17 +4,17 @@ import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
 import { Minus, Plus } from 'lucide-react';
 import { useState } from 'react';
 
-// One answer open at a time; the first one starts open.
+// One answer open at a time; the first one starts open. Answers are HTML from the dashboard editor.
 export default function FaqAccordion({ items }) {
   const [open, setOpen] = useState(0);
   const reducedMotion = useReducedMotion();
 
   return (
     <div>
-      {items.map(([question, answer], index) => {
+      {items.map(({ id, question, answer }, index) => {
         const selected = open === index;
         return (
-          <div className={`faq-item ${selected ? 'selected' : ''}`} key={question}>
+          <div className={`faq-item ${selected ? 'selected' : ''}`} key={id}>
             <button
               aria-expanded={selected}
               aria-controls={`answer-${index}`}
@@ -32,7 +32,7 @@ export default function FaqAccordion({ items }) {
                   exit={{ height: 0, opacity: 0 }}
                   transition={{ duration: reducedMotion ? 0 : 0.25 }}
                 >
-                  <p>{answer}</p>
+                  <div className="rich-content" dangerouslySetInnerHTML={{ __html: answer }} />
                 </motion.div>
               )}
             </AnimatePresence>

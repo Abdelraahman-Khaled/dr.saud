@@ -26,6 +26,9 @@ export function proxy(request) {
   const hasLocalePrefix = locales.some((locale) => pathname === `/${locale}` || pathname.startsWith(`/${locale}/`));
   if (hasLocalePrefix || pathname.startsWith('/_next/') || publicFiles.has(pathname)) return;
 
+  // The dashboard, its API and uploaded images are not localized pages.
+  if (/^\/(dashboard|api|uploads)(\/|$)/.test(pathname)) return;
+
   const url = request.nextUrl.clone();
 
   // Unknown files (e.g. /favicon.ico) get the localized 404 page instead of a redirect.

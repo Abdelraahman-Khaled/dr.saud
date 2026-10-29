@@ -8,10 +8,11 @@ import JourneySection from '@/components/home/JourneySection';
 import PrepareSection from '@/components/home/PrepareSection';
 import ServicesSection from '@/components/home/ServicesSection';
 import TrustStrip from '@/components/home/TrustStrip';
-import { getArticles, getProcedures } from '@/content';
+import { getProcedures } from '@/content';
 import { getDictionary, getLocale } from '@/lib/dictionaries';
 import { pageMetadata } from '@/lib/metadata';
 import { routes } from '@/lib/routes';
+import { getArticles, getFaqs } from '@/server/articles';
 
 export async function generateMetadata() {
   const lang = await getLocale();
@@ -36,8 +37,8 @@ export default async function HomePage() {
       <ServicesSection lang={lang} dict={dict} procedures={getProcedures(lang)} />
       <JourneySection text={dict.home.journey} illustrativeImage={dict.common.illustrativeImage} />
       <PrepareSection lang={lang} dict={dict} />
-      <ArticlesSection lang={lang} dict={dict} articles={getArticles(lang)} />
-      <FaqSection dict={dict} />
+      <ArticlesSection lang={lang} dict={dict} articles={getArticles(lang, { limit: 3 })} />
+      <FaqSection dict={dict} items={getFaqs(lang, { homeOnly: true })} />
       <ContactSection dict={dict} />
     </>
   );

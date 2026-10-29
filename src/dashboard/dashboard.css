@@ -1,0 +1,38 @@
+/* Dashboard styles: Tailwind utilities (as in the Dr. AlMunifi dashboard), scanned only from the
+   dashboard's own files. Not processed by postcss-rtlcss (see postcss-rtlcss-site.cjs). */
+@import "tailwindcss" source(none);
+@source "../app/dashboard";
+@source "./";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme {
+  --font-sans: var(--font-tajawal), ui-sans-serif, system-ui, sans-serif;
+
+  --color-brand-25: #f2f7ff;
+  --color-brand-50: #ecf3ff;
+  --color-brand-100: #dde9ff;
+  --color-brand-200: #c2d6ff;
+  --color-brand-300: #9cb9ff;
+  --color-brand-400: #7592ff;
+  --color-brand-500: #465fff;
+  --color-brand-600: #3641f5;
+  --color-brand-700: #2a31d8;
+
+  --color-navy: #104e64;
+}
+
+body {
+  background: #f9fafb;
+  color: #1d2939;
+}
+
+/* Rendered HTML (previews, FAQ list): spacing that Tailwind's preflight removes. */
+.prose h1 { font-size: 2rem; font-weight: 800; margin: 0 0 1rem; line-height: 1.3; }
+.prose h2 { font-size: 1.5rem; font-weight: 700; margin: 1.5rem 0 0.75rem; line-height: 1.4; }
+.prose h3 { font-size: 1.25rem; font-weight: 600; margin: 1.25rem 0 0.5rem; }
+.prose > :first-child { margin-top: 0; }
+.prose p { margin: 0 0 0.85rem; line-height: 1.8; }
+.prose a { color: #2563eb; text-decoration: underline; }
+.prose blockquote { border-inline-start: 4px solid #e5e7eb; padding-inline-start: 1rem; color: #4b5563; }
+.prose mark { background: #fef08a; }

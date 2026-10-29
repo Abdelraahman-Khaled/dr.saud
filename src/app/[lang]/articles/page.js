@@ -1,8 +1,8 @@
 import ArticlesSection from '@/components/articles/ArticlesSection';
 import Breadcrumbs from '@/components/ui/Breadcrumbs';
-import { getArticles } from '@/content';
 import { getDictionary, getLocale } from '@/lib/dictionaries';
 import { pageMetadata } from '@/lib/metadata';
+import { getArticles } from '@/server/articles';
 
 export async function generateMetadata() {
   const lang = await getLocale();

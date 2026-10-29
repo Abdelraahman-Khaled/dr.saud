@@ -1,4 +1,7 @@
 @import "tailwindcss";
+/* The dashboard has its own stylesheet (src/dashboard/dashboard.css). */
+@source not "./dashboard";
+@source not "../dashboard";
 
 /* Site styles, in cascade order. They are written for RTL (Arabic); postcss-rtlcss generates
    the mirrored rules for LTR (English) at build time. */
@@ -9,3 +12,4 @@
 @import "../styles/pages.css";
 @import "../styles/responsive.css";
 @import "../styles/ui.css";
+@import "../styles/rich-content.css";
