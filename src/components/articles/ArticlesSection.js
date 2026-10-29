@@ -33,7 +33,7 @@ export default function ArticlesSection({ lang, dict, articles, asPage = false }
               transition={{ duration: 0.6, delay: article.index * 0.1 }}
             >
               <Link href={routes.article(lang, article.slug)} className="editorial-photo-link" aria-label={article.title}>
-                <ArticleCover dict={dict} index={article.index} compact />
+                <ArticleCover dict={dict} index={article.index} compact eager={asPage && article.index === 0} />
                 <span className="editorial-tag">{article.cat}</span>
               </Link>
               <div className="editorial-body">

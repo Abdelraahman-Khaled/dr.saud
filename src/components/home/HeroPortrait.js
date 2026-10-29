@@ -10,7 +10,7 @@ export default function HeroPortrait({ name, title, badge, years }) {
 
   return (
     <div className="portrait-composition">
-      <Photo src="/doctor-saud.webp" alt={name} sizes="(max-width: 800px) 100vw, 560px" portrait preload />
+      <Photo src="/doctor-saud.webp" alt={name} sizes="(max-width: 800px) 100vw, 560px" portrait eager />
       <div className="portrait-shade" />
       <motion.div
         className="portrait-badge"

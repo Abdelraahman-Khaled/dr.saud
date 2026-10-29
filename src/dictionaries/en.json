@@ -349,7 +349,27 @@
       "A convenient time to contact you, without sending sensitive medical reports or photos in the first message."
     ],
     "urgentTitle": "Urgent cases",
-    "urgentText": "WhatsApp is not an emergency channel. If you have severe symptoms or rapid deterioration, go to the nearest emergency department."
+    "urgentText": "WhatsApp is not an emergency channel. If you have severe symptoms or rapid deterioration, go to the nearest emergency department.",
+    "form": {
+      "kicker": "Contact form",
+      "title": "Send your enquiry",
+      "text": "Fill in the details below and WhatsApp will open with a ready message you can review before sending.",
+      "name": "Name",
+      "phone": "Mobile number",
+      "topic": "Type of enquiry",
+      "choose": "Choose the type of enquiry",
+      "topics": ["Hernia", "Abdominal wall reconstruction", "Gallbladder", "Appendix", "Cysts and lumps", "General enquiry"],
+      "time": "Best time to contact you",
+      "anyTime": "Any time",
+      "times": ["Morning", "Afternoon", "Evening"],
+      "message": "Your message",
+      "messagePlaceholder": "Briefly describe your enquiry, without reports or sensitive medical information.",
+      "submit": "Send via WhatsApp",
+      "note": "Submitting the form does not confirm a booking; appointments are confirmed by reception.",
+      "required": "This field is required.",
+      "invalidPhone": "Please enter a valid mobile number.",
+      "messageIntro": "Hello, I would like to ask about an appointment with Dr. Saud."
+    }
   },
   "article": {
     "generalContent": "General educational content",

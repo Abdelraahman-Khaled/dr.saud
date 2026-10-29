@@ -1,6 +1,7 @@
 import { MapPin, MessageCircle } from 'lucide-react';
 import Breadcrumbs from '@/components/ui/Breadcrumbs';
 import ContactButton from '@/components/ui/ContactButton';
+import ContactForm from '@/components/ui/ContactForm';
 import PageHeading from '@/components/ui/PageHeading';
 import { getDictionary, getLocale } from '@/lib/dictionaries';
 import { pageMetadata } from '@/lib/metadata';
@@ -45,6 +46,7 @@ export default async function ContactPage() {
           <small>{contact.whatsappNote}</small>
         </div>
       </section>
+      <ContactForm form={contact.form} />
       <section className="container contact-checklist">
         <h2>{contact.checklistTitle}</h2>
         <ol>

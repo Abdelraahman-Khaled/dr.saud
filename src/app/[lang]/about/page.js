@@ -30,7 +30,7 @@ export default async function AboutPage() {
             alt={dict.common.doctorName}
             sizes="(max-width: 800px) 100vw, 45vw"
             portrait
-            preload
+            eager
           />
         </div>
         <div>

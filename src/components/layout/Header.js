@@ -86,7 +86,7 @@ export default function Header({ lang, dict, procedures }) {
     <header>
       <div className="container nav">
         <Link className="logo" href={routes.home(lang)} aria-label={dict.header.homeLabel} onClick={closeMenus}>
-          <Logo common={dict.common} preload />
+          <Logo common={dict.common} />
         </Link>
         <button
           ref={menuToggle}
